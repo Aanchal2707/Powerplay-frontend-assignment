@@ -1,0 +1,93 @@
+.statusContainer {
+    padding: 3rem; /* p-12 */
+    text-align: center;
+    border-radius: 0.5rem; /* rounded-lg */
+    background-color: #fff; /* bg-white */
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06); /* shadow-md */
+}
+
+@media (prefers-color-scheme: dark) {
+    .statusContainer {
+        background-color: #1f2937; /* dark:bg-gray-800 */
+    }
+}
+
+.loadingContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 3rem; /* p-12 */
+}
+
+.loadingText {
+    margin-top: 1rem; /* mt-4 */
+    font-size: 1.125rem; /* text-lg */
+    line-height: 1.75rem;
+    font-weight: 500; /* font-medium */
+}
+
+.errorContainer {
+    padding: 3rem; /* p-12 */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #fee2e2; /* bg-red-100 */
+    border: 1px solid #fca5a5; /* border-red-400 */
+    border-radius: 0.5rem; /* rounded-lg */
+}
+
+@media (prefers-color-scheme: dark) {
+    .errorContainer {
+        background-color: #450a0a; /* dark:bg-red-900 */
+        border-color: #7f1d1d; /* dark:border-red-700 */
+    }
+}
+
+.emoji {
+    font-size: 2.25rem; /* text-4xl */
+    line-height: 2.5rem;
+    margin-bottom: 0.5rem; /* mb-2 */
+    display: block;
+}
+
+.errorTitle {
+    font-size: 1.125rem; /* text-lg */
+    line-height: 1.75rem;
+    font-weight: 700; /* font-bold */
+    color: #b91c1c; /* text-red-700 */
+}
+
+@media (prefers-color-scheme: dark) {
+    .errorTitle {
+        color: #fecaca; /* dark:text-red-200 */
+    }
+}
+
+.errorMessage {
+    color: #dc2626; /* text-red-600 */
+    margin-top: 0.25rem; /* mt-1 */
+}
+
+@media (prefers-color-scheme: dark) {
+    .errorMessage {
+        color: #fda4af; /* dark:text-red-300 */
+    }
+}
+
+.emptyTitle {
+    font-size: 1.125rem; /* text-lg */
+    line-height: 1.75rem;
+    font-weight: 500; /* font-medium */
+}
+
+.emptySubtitle {
+    color: #4b5563; /* text-gray-600 */
+}
+
+@media (prefers-color-scheme: dark) {
+    .emptySubtitle {
+        color: #9ca3af; /* dark:text-gray-400 */
+    }
+}

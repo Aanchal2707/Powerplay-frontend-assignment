@@ -1,0 +1,143 @@
+.searchBarContainer {
+    position: sticky;
+    top: 1rem; /* top-4 */
+    z-index: 10;
+    background-color: rgba(243, 244, 246, 0.8); /* bg-gray-100 bg-opacity-80 */
+    backdrop-filter: blur(10px);
+    border-radius: 0.5rem; /* rounded-lg */
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05); /* shadow-sm */
+    padding: 1rem; /* p-4 */
+    display: flex;
+    flex-direction: column;
+    gap: 1rem; /* gap-4 */
+}
+
+@media (min-width: 640px) { /* sm: */
+    .searchBarContainer {
+        flex-direction: row;
+        align-items: center;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    .searchBarContainer {
+        background-color: rgba(17, 24, 39, 0.8); /* dark:bg-gray-900 dark:bg-opacity-80 */
+    }
+}
+
+.searchInputWrapper {
+    position: relative;
+    flex-grow: 1;
+}
+
+.searchInput {
+    width: 90%;
+    padding: 0.75rem 1rem 0.75rem 2.5rem; /* px-4 py-3 pl-10 */
+    border-radius: 0.5rem; /* rounded-lg */
+    box-shadow: inset 0 2px 4px 0 rgba(0, 0, 0, 0.05); /* shadow-inner */
+    background-color: #fff; /* bg-white */
+    border: 1px solid #d1d5db; /* border border-gray-300 */
+    outline: none;
+}
+
+.searchInput:focus {
+    box-shadow: 0 0 0 2px #3b82f6; /* focus:ring-2 focus:ring-blue-500 */
+    border-color: #3b82f6;
+}
+
+@media (prefers-color-scheme: dark) {
+    .searchInput {
+        background-color: #1f2937; /* dark:bg-gray-800 */
+        border-color: #374151; /* dark:border-gray-700 */
+    }
+}
+
+.searchIcon {
+    width: 1.25rem; /* w-5 */
+    height: 1.25rem; /* h-5 */
+    color: #9ca3af; /* text-gray-400 */
+    position: absolute;
+    top: 50%;
+    left: 0.75rem; /* left-3 */
+    transform: translateY(-50%);
+}
+
+.filterLabel {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem; /* space-x-2 */
+    padding: 0.5rem 1rem; /* py-2 px-4 */
+    border-radius: 0.5rem; /* rounded-lg */
+    background-color: #fff; /* bg-white */
+    box-shadow: inset 0 2px 4px 0 rgba(0, 0, 0, 0.05); /* shadow-inner */
+    border: 1px solid #d1d5db; /* border border-gray-300 */
+    cursor: pointer;
+    user-select: none;
+}
+
+@media (min-width: 640px) { /* sm: */
+    .filterLabel {
+        justify-content: flex-start;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    .filterLabel {
+        background-color: #1f2937; /* dark:bg-gray-800 */
+        border-color: #374151; /* dark:border-gray-700 */
+    }
+}
+
+.filterCheckbox {
+    width: 1.25rem; /* h-5 w-5 */
+    height: 1.25rem;
+    color: #2563eb; /* text-blue-600 */
+    border-radius: 0.25rem; /* rounded */
+}
+
+.filterCheckbox:focus {
+    box-shadow: 0 0 0 2px #3b82f6; /* focus:ring-blue-500 */
+}
+
+.filterText {
+    font-weight: 500; /* font-medium */
+    font-size: 0.875rem; /* text-sm */
+    line-height: 1.25rem;
+    white-space: nowrap;
+}
+
+.suggestionsList {
+    position: absolute;
+    width: 95%;
+    background-color: #fff;
+    border: 1px solid #d1d5db;
+    border-top: none;
+    border-radius: 0 0 0.5rem 0.5rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    z-index: 10;
+}
+
+.suggestionsList li {
+    padding: 0.75rem 1rem;
+    cursor: pointer;
+}
+
+.suggestionsList li:hover {
+    background-color: #f3f4f6;
+}
+
+@media (prefers-color-scheme: dark) {
+    .suggestionsList {
+        background-color: #1f2937;
+        border-color: #374151;
+    }
+
+    .suggestionsList li:hover {
+        background-color: #374151;
+    }
+}
+
